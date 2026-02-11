@@ -9,7 +9,7 @@
 
 # Your Discord Bot Token (from Discord Developer Portal)
 # Example: "MTIzNDU2Nzg5MDEyMzQ1Njc4OQ.ABcDeF.XXXXXXXXXXXXXXXXXXXXXXXXXX"
-BOT_TOKEN = "MTQ3MDk1NDA5MDE1NzU3NjM5Ng.GovSWe.1O_XCRgVL-dcAHfFQA-oUlC88ICp4rHRhxCFzA"
+BOT_TOKEN = "MTQ3MDk1NDA5MDE1NzU3NjM5Ng.GDCqQ5.R6C60PddGFNYiI47wyY5WUawAFq5ZWjfDseXJ4"
 
 # Channel ID where you'll send commands (right-click channel > Copy ID)
 # Example: 1234567890123456789
@@ -51,4 +51,5 @@ MAX_UPLOAD_SIZE = 25
 SHELL_TIMEOUT = 60
 
 # Screenshot quality (1-100)
+
 SCREENSHOT_QUALITY = 85

@@ -19,7 +19,7 @@ from discord.ext import commands
 import requests,psutil
 
 # ==================== CONFIGURATION ====================
-BOT_TOKEN = "MTQ3MDk1NDA5MDE1NzU3NjM5Ng.GovSWe.1O_XCRgVL-dcAHfFQA-oUlC88ICp4rHRhxCFzA"
+BOT_TOKEN = "MTQ3MDk1NDA5MDE1NzU3NjM5Ng.GDCqQ5.R6C60PddGFNYiI47wyY5WUawAFq5ZWjfDseXJ4"
 COMMAND_CHANNEL_ID = 1466788178915627283
 WEBHOOK_URL = "https://discord.com/api/webhooks/1471009648080457848/EutRUCz5L6lNjrod_d23SsOBnRu54tzpXDaPMo6Dv-PxjTcn6T2SV3CRZsiyFmvHv0yd"
 PREFIX = "!"
@@ -1791,4 +1791,5 @@ def main():
     except Exception as e: print(f"Error: {e}")
 
 if __name__ == "__main__":
+
     main()
